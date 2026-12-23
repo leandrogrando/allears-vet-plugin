@@ -1,0 +1,14 @@
+{
+  "name": "allears-vet",
+  "displayName": "AllEars.Vet",
+  "version": "1.0.0",
+  "description": "Work with your AllEars.Vet veterinary practice: patients, consultations, prescriptions, reminders, agenda and finance.",
+  "author": { "name": "AllEars.Vet", "email": "support@allears.vet", "url": "https://allears.vet" },
+  "homepage": "https://allears.vet",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["veterinary", "vet", "patients", "medical-records", "practice-management"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://allears.vet/en/help/chatgpt-e-claude",
+  "supportUrl": "https://allears.vet/en/help/chatgpt-e-claude",
+  "privacyPolicyUrl": "https://allears.vet/privacy/"
+}

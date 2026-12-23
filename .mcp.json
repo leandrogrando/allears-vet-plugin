@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "allears-vet": { "type": "http", "url": "https://api.allears.vet/mcp/vet" }
+  }
+}
