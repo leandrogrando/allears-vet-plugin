@@ -7,7 +7,7 @@ Connects Claude to [AllEars.Vet](https://allears.vet), the veterinary practice a
 - **A remote MCP server**, `https://api.allears.vet/mcp/vet`, run by AllEars.Vet. You sign in with your AllEars.Vet account (OAuth) and choose which workspace the connection can see: your personal profile or one of your clinics.
 - **Skills**: static guides on how the server's tools fit together (editing records, linking consultations, using ids and links, looking up the drug and breed reference).
 
-The plugin runs no local code, hooks or commands. The only place it sends data is the server above.
+The plugin runs no local code, hooks or commands. The only place it sends data is the server above, which uses other AI services for some tools (see below).
 
 ## Requirements
 
@@ -23,6 +23,7 @@ An AllEars.Vet account, on any plan (there is a free one).
 ## Good to know
 
 - Finance tools only keep records in AllEars.Vet (a charge, a payment already received, a bill already paid). They never move money. If automatic invoicing is on in AllEars.Vet, a charge recorded as fully paid also issues its service invoice (NFS-e).
+- Another AI model writes the text of medical records, prescriptions, documents and document templates created or changed through the connection: AllEars.Vet sends that request to OpenAI, with Anthropic as backup, through OpenRouter.
 - Prescriptions are created as drafts. The veterinarian reviews and signs them in AllEars.Vet.
 - Appointments and reminders can sync to your Google Calendar and send the guardian the automatic WhatsApp reminder, following your AllEars.Vet settings.
 - Guardians' tax ids (CPF) are never sent through the connection.

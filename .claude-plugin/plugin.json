@@ -1,7 +1,7 @@
 {
   "name": "allears-vet",
   "displayName": "AllEars.Vet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with your AllEars.Vet veterinary practice: patients, consultations, prescriptions, reminders, agenda and finance.",
   "author": { "name": "AllEars.Vet", "email": "support@allears.vet", "url": "https://allears.vet" },
   "homepage": "https://allears.vet",
